@@ -1,10 +1,10 @@
 { callPackage, fetchurl }:
 let
-  version = "1.102.63";
-  hash = "1wg2wwsh0dbvss3q092lbfnakjxmq93bn3vk7npcb9knplqicbgs";
+  version = "1.102.65";
+  hash = "0msp4pg726dfd63vgy5459ch5srb5qf7591mxpld2p0hidmk4j0d";
 in
 callPackage ./build-brave.nix { } {
   pname = "brave-beta";
   inherit version hash;
-  url = "https://github.com/brave/brave-browser/releases/download/v1.102.63/brave-browser-beta_1.102.63_amd64.deb";
+  url = "https://github.com/brave/brave-browser/releases/download/v1.102.65/brave-browser-beta_1.102.65_amd64.deb";
 }
